@@ -45,11 +45,13 @@ module l0 (clk, in, out, rd, wr, o_full, reset, o_ready);
    else begin
 
       /////////////// version1: read all row at a time ////////////////
+   /*
       if (rd == 1) begin
          rd_en <= -1; //this will make rd_en all 1
       end else begin
          rd_en <= 0;
       end
+	  */
       ///////////////////////////////////////////////////////
 
       //////////////// version2: read 1 row at a time /////////////////
